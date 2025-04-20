@@ -1,3 +1,5 @@
+https://chatgpt.com/canvas/shared/6804e70bd09481919364e90a7b49579a
+
 Para mejorar el SEO de la página compartida en ChatGPT Canvas titulada **"Secure-transmission-web"**, he preparado una estructura en formato AsciiDoc que puedes utilizar como base para documentar y optimizar tu proyecto. Esta estructura incluye secciones clave como descripción del proyecto, estructura de archivos, implementación de SEO, y consideraciones de seguridad.
 
 ---
