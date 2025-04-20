@@ -1,1 +1,4 @@
-Welcome to the CUSTOM-DOMING-SICAL wiki!
+Welcome to the CUSTOM-DOMING-SICAL!
+
+# proyecto python:
+
